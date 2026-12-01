@@ -21,7 +21,7 @@ import sqlite3
 from langgraph.prebuilt import ToolNode, tools_condition
 from langchain_community.tools import DuckDuckGoSearchRun
 from langchain_core.tools import tool, BaseTool
-from langchain_mcp_adapters.client import MultiServerMCPClient
+
 import aiosqlite
 import requests
 import requests
